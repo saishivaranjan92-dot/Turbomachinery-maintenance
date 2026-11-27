@@ -1,5 +1,7 @@
 # Turbomachinery Predictive Maintenance & Operational Decision System
 
+https://turbomachinery-maintenance.streamlit.app/
+
 An end-to-end predictive maintenance and prescriptive dispatch application built on 100,000 industrial turbomachinery telemetry records. Rather than optimizing for misleading lab accuracy, this project focuses on data integrity, asymmetric financial cost minimization, and actionable maintenance work orders deployed via Streamlit.
 
 Problem & Data Integrity Audit
